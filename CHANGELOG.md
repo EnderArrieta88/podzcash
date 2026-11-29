@@ -5,6 +5,13 @@ Todos los cambios relevantes de PodZcash se documentan en este archivo.
 El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/)
 y el proyecto usa [versionado semántico](https://semver.org/lang/es/).
 
+## [0.6.1](https://github.com/EnderArrieta88/podzcash/compare/v0.6.0...v0.6.1) (2026-11-29)
+
+
+### Dependencias
+
+* bump the minor-and-patch group with 7 updates ([#228](https://github.com/EnderArrieta88/podzcash/issues/228)) ([f12b345](https://github.com/EnderArrieta88/podzcash/commit/f12b3453a0a7742284ef3727df3d23d2a9b8b119))
+
 ## [0.6.0](https://github.com/EnderArrieta88/podzcash/compare/v0.5.2...v0.6.0) (2026-11-24)
 
 
